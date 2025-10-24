@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Salvador Rodriguez | Portfolio</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/p5.min.js"></script>
+</head>
+<body>
+  <header>
+    <img src="img/IMG-20250912-WA0090.jpg" alt="Salvador" class="avatar" />
+    <h1>Salvador Martín Rodríguez Márquez</h1>
+    <p class="tagline">Diseñador Gráfico · CM · Arte Generativo</p>
+  </header>
+
+  <main>
+    <!-- ARTE GENERATIVO -->
+    <section id="arte">
+      <h2>Arte Generativo</h2>
+      <p class="intro">
+        Exploro la intersección entre código y emoción. Cada sketch es un micro-mundo que reacciona a tu presencia: mové el mouse, hacé clic, cambiá la gravedad. La estética anaranjada evoca el calor del atardecer digital.
+      </p>
+
+      <div class="tabs">
+        <button class="tab-button active" onclick="setSketch(0)">Ondas</button>
+        <button class="tab-button" onclick="setSketch(1)">Partículas</button>
+        <button class="tab-button" onclick="setSketch(2)">Texto Fluido</button>
+      </div>
+
+      <div id="canvas-container"></div>
+      <p class="hint">Interactuá: mouse = fuerza · clic = cambio de paleta</p>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre">
+      <h2>Sobre mí</h2>
+      <p class="texto-estilo">
+        Soy estudiante de la carrera de Diseño Multimedial en la Escuela Da Vinci, cursando el 3er cuatrimestre. Mi pasión por el diseño abarca desde los dibujos tradicionales hasta la creación de páginas web. Disfruto mucho de la edición de video y la programación creativa, siempre con ganas de aprender más y explorar nuevas herramientas. Manejo a fondo el paquete Adobe y trabajo de forma independiente como CM y diseñador gráfico. Además, tengo conocimientos en Cinema 4D y Adobe Audition, lo que me permite tomar proyectos desde la idea visual hasta la entrega final.
+      </p>
+    </section>
+
+    <!-- TRABAJOS -->
+    <section id="trabajos-realizados">
+      <h2>Trabajos Seleccionados</h2>
+      <div class="galeria">
+        <figure>
+          <div class="img-box">
+            <img src="/img/Trabajo1.jpg" alt="Spiderman" />
+          </div>
+          <figcaption>
+            Calco Poster Spiderman
+            <div class="desc">Reinterpretación vectorial del key-art oficial, manteniendo la esencia del personaje con líneas limpias y sombras planas.</div>
+          </figcaption>
+        </figure>
+
+        <figure>
+          <div class="img-box">
+            <img src="img/trabajo2.png" alt="Ferrari" />
+          </div>
+          <figcaption>
+            Diseño Ferrari
+            <div class="desc">Propuesta para campaña publicitaria de Ferrari en la F1, 3d en illustrator</div>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="experiencia">
+        <h2>Experiencia como CM & Diseñador</h2>
+        <p class="texto-estilo">
+          Gestión integral de redes sociales: desde la creación de contenido visual hasta la estrategia de publicación y comunidad. Cada cuenta es un universo visual distinto, adaptado al público y al estilo de la marca.
+        </p>
+      
+        <div class="galeria">
+            <figure>
+                <div class="img-box">
+                  <a href="https://www.instagram.com/lorem.ipsum.indumentaria/" target="_blank">
+                    <img src="img/Capturra.PNG" alt="Lorem Ipsum Indumentaria" />
+                  </a>
+                </div>
+                <figcaption>
+                  @lorem.ipsum.indumentaria
+                  <div class="desc">
+                    <strong>Rol:</strong> Diseñador Gráfico + CM<br>
+                    <strong>Contenido:</strong> 12 publicaciones · 94 seguidores<br>
+                    Diseño de estampados personalizados bajo pedido. Cada remera lleva ilustraciones creadas desde cero, listas para ser impresas y entregadas.
+                  </div>
+                </figcaption>
+              </figure>
+      
+          <figure>
+            <div class="img-box">
+              <a href="https://www.instagram.com/altair.luxury/" target="_blank">
+                <img src="img/Captura.PNG" alt="Altair Luxury" />
+              </a>
+            </div>
+            <figcaption>
+              @altair.luxury
+              <div class="desc">
+                <strong>Rol:</strong> CM + Editor Visual<br>
+                <strong>Contenido:</strong> 13 publicaciones · 186 seguidores<br>
+                Lujo y sorteos exclusivos. Diseño de plantillas y copy.
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+  </main>
+
+  <footer>
+    <ul>
+      <li>Carrera: Diseño Multimedial</li>
+      <li>Materia: Diseño y Programación Web I</li>
+      <li>Turno: Noche</li>
+      <li>Comisión: DMN3AP</li>
+      <li>Docente: Antonio Gabriel Rubio</li>
+      <li>Mes y Año: Octubre 2025</li>
+    </ul>
+  </footer>
+
+  <script src="/js/sketches.js"></script>
+</body>
+</html>
